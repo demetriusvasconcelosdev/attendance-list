@@ -13,3 +13,17 @@ The domain validates names and searches the roster. The register receives a cloc
 ## Verification
 
 Run `npm test` and `npm run build`. To check persistence, register a name, reload, remove it and undo the removal.
+
+<!-- fluxo -->
+## Fluxo da aplicação
+
+Digite o nome de quem chegou e selecione **Registrar presença**. A lista mostra o horário de entrada e atualiza a contagem.
+
+**1. Lista antes da primeira presença**
+
+![Lista antes da primeira presença](docs/fluxo/1.png)
+
+**2. Ana Lima registrada com horário de chegada**
+
+![Ana Lima registrada com horário de chegada](docs/fluxo/2.png)
+<!-- /fluxo -->
