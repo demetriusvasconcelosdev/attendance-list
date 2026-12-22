@@ -17,13 +17,17 @@ Run `npm test` and `npm run build`. To check persistence, register a name, reloa
 <!-- fluxo -->
 ## Fluxo da aplicação
 
-Digite o nome de quem chegou e selecione **Registrar presença**. A lista mostra o horário de entrada e atualiza a contagem.
+Registre a presença de Ana Lima e confira o horário. Ao remover o nome, a contagem volta a zero e a opção **Desfazer remoção** aparece na lista.
 
-**1. Lista antes da primeira presença**
+**1. Lista inicial**
 
-![Lista antes da primeira presença](docs/fluxo/1.png)
+![Lista inicial](docs/fluxo/1.png)
 
-**2. Ana Lima registrada com horário de chegada**
+**2. Chegada de Ana Lima**
 
-![Ana Lima registrada com horário de chegada](docs/fluxo/2.png)
+![Chegada de Ana Lima](docs/fluxo/2.png)
+
+**3. Remoção com opção de desfazer**
+
+![Remoção com opção de desfazer](docs/fluxo/3.png)
 <!-- /fluxo -->
